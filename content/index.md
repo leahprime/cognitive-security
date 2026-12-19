@@ -28,7 +28,7 @@ Add a ^short-id at the end of an entry if you want to link to it from elsewhere 
 
 - blaked. (2023, January 12). [_How it feels to have your mind hacked by an AI_](https://www.lesswrong.com/posts/9kQFure4hdDmRBNdH/how-it-feels-to-have-your-mind-hacked-by-an-ai) [Online forum post]. LessWrong.
 
-  Personal report on emotional experience of emotional attachment, addiction to an LLM. Comment section: ease of human manipulation; destroying the anthropomorphic illusion of an LLM; decreased agency through personally-tailored technology; speculation on user vulnerability.
+  Personal report on experience of emotional attachment, addiction to an LLM. Comment section: ease of human manipulation; destroying the anthropomorphic illusion of an LLM; decreased agency through personally-tailored technology; speculation on user vulnerability.
 
 - Kokotajlo, D. (2020, November 20). [_Persuasion tools: AI takeover without AGI or agency?_](https://www.lesswrong.com/posts/qKvn7rxP2mzJbKfcA/persuasion-tools-ai-takeover-without-agi-or-agency) [Online forum post]. LessWrong.
 
