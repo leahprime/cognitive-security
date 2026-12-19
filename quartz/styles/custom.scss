@@ -217,8 +217,10 @@ article a.external {
 // Used on pages with `cssclasses: [reading-list]`. Each entry is a list item: the citation,
 // then the annotation indented beneath it.
 .page > #quartz-body .center > article.reading-list {
-  & > .markdown-preview-view > ul,
-  & > .markdown-preview-view > .el-ul > ul {
+  // only lists whose items hold a citation and an annotation (two paragraphs); ordinary bullet
+  // lists on the page keep their normal look
+  & > .markdown-preview-view > ul:has(> li > p + p),
+  & > .markdown-preview-view > .el-ul > ul:has(> li > p + p) {
     list-style: none;
     padding: 0;
     margin: 2rem 0;
@@ -278,4 +280,50 @@ article a.external {
 
 #quartz-body:has(article.no-numbering) .sidebar.left ul.toc-content li > a::before {
   content: none;
+}
+
+// ---- Footnote citations ---------------------------------------------------------
+// Superscript numbers in the text link to a list of citations at the bottom of the page. Numbers
+// are assigned automatically in order of first appearance.
+
+article sup.footnote-ref {
+  line-height: 0;
+  margin-left: 0.1em;
+
+  & > a {
+    background: none;
+    padding: 0;
+    font-size: 0.8em;
+    font-weight: 600;
+    text-decoration: none;
+  }
+}
+
+article section.footnotes {
+  margin-top: 3rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+
+  // the "Footnotes" heading is not a numbered section, and its own rule replaces the default <hr>
+  & > hr {
+    display: none;
+  }
+
+  & ol {
+    padding-left: 1.4rem;
+  }
+
+  & li > p {
+    margin: 0.4rem 0;
+    font-weight: 400;
+  }
+}
+
+// (same specificity as the numbering rules above, so it wins)
+.page > #quartz-body .center > article section.footnotes > h2 {
+  margin-top: 0;
+
+  &::before {
+    content: none;
+  }
 }

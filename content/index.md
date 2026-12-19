@@ -1,5 +1,5 @@
 ---
-title: Cognitive Security Reading List
+title: Cognitive Security & Epistemic Resilience
 description: An annotated reading list on cognitive security created by @leahprime
 cssclasses:
   - reading-list
@@ -13,7 +13,16 @@ Cognitive security is one point in a larger constellation including: mis- and di
 
 ## Premise
 
+_Cognitive security_ is “the ability of humans to maintain control over their beliefs and actions.”[^kokotajlo]
+
 ### Requirements for epistemic resilience (human)
+
+Epistemic resilience as a societal trait requires multiple factors to be resilient and robust:
+
+- Broadly-held trust and confidence in institutions of record
+- A general ability for people to access and navigate their information environment
+- Collective, free access to epistemically-sound information
+- A strong cultural and social framework for assessing and metabolizing information
 
 ## Reading list
 
@@ -82,3 +91,5 @@ SECTION SCAFFOLDING (parked until there are enough entries to organize):
 
 - [TODO: Title](https://example.com) — Author (Year). _Type._ Why it matters.
 -->
+
+[^kokotajlo]: Kokotajlo, D. (2020, November 20). [_Persuasion tools: AI takeover without AGI or agency?_](https://www.lesswrong.com/posts/qKvn7rxP2mzJbKfcA/persuasion-tools-ai-takeover-without-agi-or-agency) [Online forum post]. LessWrong.
