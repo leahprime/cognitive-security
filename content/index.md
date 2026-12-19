@@ -8,12 +8,18 @@ A curated reading list on cognitive security, annotated by [Leah (Prime)](https:
 <!--
 ENTRY FORMAT (copy for each item):
 
-Author, A. A. (Year). _Title of work_. Publisher or venue. [https://link](https://link)
+Author, A. A. (Year). [_Title of work_](https://link) [Description of format]. Publisher or venue.
+
+The title is the link. Add the APA 7 format description in square brackets after the title, for example [Online forum post], [Podcast episode], [Video] or [Preprint].
 
 A 3-5 sentence summary, hand-written.
 
 Add a ^short-id at the end of an entry if you want to link to it from elsewhere on the page.
 -->
+
+Steinhardt, J. [jsteinhardt]. (2026, May 25). [_Cognitive security as an AI safety cause area_](https://www.lesswrong.com/posts/KGcE7eAdfxHchk25X/cognitive-security-as-an-ai-safety-cause-area) [Online forum post]. LessWrong.
+
+jsteinhardt identifies cognitive security as an area of AI safety, and defines cognitive security as “the ability of humans to maintain control over their beliefs and actions.” Three vectors for harm are described: persuasion, AI psychosis (destabilized self through social and emotional over-reliance on AI), and convincing impersonation. Incentives to undermine cognitive security include to drive platform engagement, sell products, and for government purposes. Evaluations and studies are proposed as paths to navigating cognitive security and AI.
 
 <!--
 SECTION SCAFFOLDING (parked until there are enough entries to organize):
