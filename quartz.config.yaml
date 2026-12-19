@@ -24,9 +24,9 @@ configuration:
         gray: "#70727f"
         darkgray: "#464854"
         dark: "#1c1d26"
-        secondary: "#3b46c4"
-        tertiary: "#6b74e0"
-        highlight: rgba(59, 70, 196, 0.08)
+        secondary: "#0f766e"
+        tertiary: "#2a9d8f"
+        highlight: rgba(15, 118, 110, 0.09)
         textHighlight: "#fff23688"
       darkMode:
         light: "#14151b"
@@ -34,9 +34,9 @@ configuration:
         gray: "#80838f"
         darkgray: "#d2d4dc"
         dark: "#ececf1"
-        secondary: "#97a1ff"
-        tertiary: "#b5bbff"
-        highlight: rgba(151, 161, 255, 0.12)
+        secondary: "#5fd3c4"
+        tertiary: "#9be5da"
+        highlight: rgba(95, 211, 196, 0.12)
         textHighlight: "#b3aa0288"
   links:
     markdownLinkResolution: shortest
