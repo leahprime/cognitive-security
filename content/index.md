@@ -26,6 +26,10 @@ Each entry is one list item: the citation, a blank line, then the summary indent
 Add a ^short-id at the end of an entry if you want to link to it from elsewhere on the page.
 -->
 
+- blaked. (2023, January 12). [_How it feels to have your mind hacked by an AI_](https://www.lesswrong.com/posts/9kQFure4hdDmRBNdH/how-it-feels-to-have-your-mind-hacked-by-an-ai) [Online forum post]. LessWrong.
+
+  Personal report on emotional experience of emotional attachment, addiction to an LLM. Comment section: ease of human manipulation; destroying the anthropomorphic illusion of an LLM; decreased agency through personally-tailored technology; speculation on user vulnerability.
+
 - Kokotajlo, D. (2020, November 20). [_Persuasion tools: AI takeover without AGI or agency?_](https://www.lesswrong.com/posts/qKvn7rxP2mzJbKfcA/persuasion-tools-ai-takeover-without-agi-or-agency) [Online forum post]. LessWrong.
 
   Daniel Kokotajlo \[[AI 2027](https://ai-2027.com)\] writes about types of persuasion tools (e.g., targeting, recommendation feeds, chatbots) and their strengthening by AI. Acknowledges that while the Internet has “many inventions that improve collective epistemology [e.g., Wikipedia] [...] collective epistemology has deteriorated[.]” Speculates ideological strife as an outcome of effective persuasion tools; epistemological degradation could influence priorities of AI safety policy.
