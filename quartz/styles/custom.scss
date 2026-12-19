@@ -258,3 +258,10 @@ article a.external {
     }
   }
 }
+
+// The reading list's first line (the byline) is set one size smaller.
+.page > #quartz-body .center > article.reading-list {
+  & > .markdown-preview-view > .el-p:first-child {
+    font-size: 0.95rem;
+  }
+}
