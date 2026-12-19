@@ -265,3 +265,17 @@ article a.external {
     font-size: 0.95rem;
   }
 }
+
+// Pages with `cssclasses: [no-numbering]` skip the section numbering, in the text and in the
+// left navigation. Remove the class from the page's frontmatter to bring the numbers back.
+.page > #quartz-body .center > article.no-numbering {
+  & h2::before,
+  & h3::before,
+  & h4::before {
+    content: none;
+  }
+}
+
+#quartz-body:has(article.no-numbering) .sidebar.left ul.toc-content li > a::before {
+  content: none;
+}

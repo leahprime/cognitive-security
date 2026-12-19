@@ -3,9 +3,10 @@ title: Cognitive Security Reading List
 description: An annotated reading list on cognitive security created by @leahprime
 cssclasses:
   - reading-list
+  - no-numbering
 ---
 
-A curated reading list on cognitive security, annotated by [Leah (Prime)](https://x.com/leahprime). _This site is a work in progress._
+_A curated reading list on cognitive security, annotated by [Leah (Prime)](https://x.com/leahprime). This site is a work in progress._
 
 Cognitive security is an aspect of AI safety and alignment.
 
