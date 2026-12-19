@@ -74,7 +74,7 @@ plugins:
   - source: "@quartz-community/table-of-contents"
     enabled: true
     options:
-      maxDepth: 3
+      maxDepth: 4
     order: 50
     layout:
       position: left

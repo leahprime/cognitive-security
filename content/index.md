@@ -5,7 +5,7 @@ cssclasses:
   - reading-list
 ---
 
-_A curated reading list on cognitive security, annotated by [Leah (Prime)](https://x.com/leahprime). This site is a work in progress._
+_A site on epistemic resilience and cognitive security, maintained and written by [Leah (Prime)](https://x.com/leahprime). This site is a work in progress._
 
 Epistemic resilience is an aspect of AI safety and alignment.
 
@@ -25,18 +25,18 @@ Online optimization algorithms rely on engagement and virality. Content, demogra
 
 AI tooling is readily available to create and distribute, at scale, mis- and disinformation. Attacks on cognitive security - 'psychological warfare,' as it's been termed - are part of agentic cyberattacks.
 
-## Premise
+### Premise
 
 _Cognitive security_ is “the ability of humans to maintain control over their beliefs and actions.”[^kokotajlo]
 
 _Epistemic resilience_ is the ability of individuals, technology systems (AI), and institutions to create and maintain grounded information ecosystems, despite shock, manipulation, and/or uncertainty.
 
-### Requirements for epistemic resilience (human)
+#### Requirements for epistemic resilience (human)
 
-Epistemic resilience a societal trait requires multiple factors to be robust:
+Epistemic resilience as a societal trait requires multiple factors to be robust:
 
 - Broadly-held trust and confidence in institutions of record
-- A general ability to access and navigate their information environment
+- A general ability to access and navigate the information environment
 - Collective, free access to epistemically-sound information
 - A strong cultural and social framework for assessing and metabolizing new information to supplant or append existing information
 
