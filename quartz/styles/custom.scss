@@ -212,3 +212,49 @@ article a.external {
     font-variant-numeric: tabular-nums;
   }
 }
+
+// ---- Reading list entries (APA annotated bibliography) -------------------------
+// Used on pages with `cssclasses: [reading-list]`. Each entry is a list item: the citation,
+// then the annotation indented beneath it.
+.page > #quartz-body .center > article.reading-list {
+  & > .markdown-preview-view > ul,
+  & > .markdown-preview-view > .el-ul > ul {
+    list-style: none;
+    padding: 0;
+    margin: 2rem 0;
+
+    & > li {
+      margin: 0;
+      padding: 1.4rem 0;
+      border-bottom: 1px solid var(--lightgray);
+
+      &:first-child {
+        padding-top: 0;
+      }
+      &:last-child {
+        border-bottom: none;
+      }
+
+      & > .list-bullet {
+        display: none;
+      }
+
+      // citation: flush left with a hanging indent (APA reference style)
+      & > p:first-of-type {
+        margin: 0 0 0.6rem;
+        padding-left: 2rem;
+        text-indent: -2rem;
+        font-weight: 400;
+        font-size: 0.95rem;
+        line-height: 1.6;
+        color: var(--dark);
+      }
+
+      // annotation: indented under the citation, regular (not italic) text
+      & > p + p {
+        margin: 0 0 0 2rem;
+        font-style: normal;
+      }
+    }
+  }
+}
