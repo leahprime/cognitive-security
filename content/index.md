@@ -3,16 +3,20 @@ title: Cognitive Security Reading List
 description: An annotated reading list on cognitive security created by @leahprime
 ---
 
-A curated starting point for anyone new to cognitive security: the practice of protecting how people perceive, reason and decide. Each entry says what it is and why it earns a place on the list.
+A curated reading list on cognitive security, annotated by [Leah (Prime)](https://x.com/leahprime).
 
 <!--
 ENTRY FORMAT (copy for each item):
 
-- [Title](https://link) — Author or host (Year). _Type._ Why it's worth reading, in one or two sentences.
+Author, A. A. (Year). _Title of work_. Publisher or venue. [https://link](https://link)
 
-Type is one of: Book, Paper, Article, Report, Podcast, Video, Website.
+A 3-5 sentence summary, hand-written.
+
 Add a ^short-id at the end of an entry if you want to link to it from elsewhere on the page.
 -->
+
+<!--
+SECTION SCAFFOLDING (parked until there are enough entries to organize):
 
 ## Start here
 
@@ -51,3 +55,4 @@ Add a ^short-id at the end of an entry if you want to link to it from elsewhere 
 [TODO: deeper or more specialized material for readers who want to go further.]
 
 - [TODO: Title](https://example.com) — Author (Year). _Type._ Why it matters.
+-->
