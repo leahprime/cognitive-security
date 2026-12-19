@@ -256,6 +256,11 @@ article a.external {
       & > p + p {
         margin: 0 0 0 2rem;
         font-style: normal;
+        // one size below the essay text, and a touch quieter, so annotations support the argument
+        // instead of competing with it
+        font-size: 0.95rem;
+        line-height: 1.65;
+        color: color-mix(in srgb, var(--darkgray) 75%, var(--gray));
       }
     }
   }

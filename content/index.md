@@ -15,6 +15,8 @@ Cognitive security is one point in a larger constellation including: mis- and di
 
 _Cognitive security_ is “the ability of humans to maintain control over their beliefs and actions.”[^kokotajlo]
 
+_Epistemic resilience_ is the ability of individuals, technology systems (AI), and institutions to create and maintain grounded information ecosystems, despite shock, manipulation, and/or uncertainty.
+
 ### Requirements for epistemic resilience (human)
 
 Epistemic resilience as a societal trait requires multiple factors to be resilient and robust:
