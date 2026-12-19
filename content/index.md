@@ -1,15 +1,29 @@
 ---
-title: Cognitive Security & Epistemic Resilience
-description: An annotated reading list on cognitive security created by @leahprime
+title: Epistemic Resilience & Cognitive Security
+description: An annotated reading list and resource document created by @leahprime
 cssclasses:
   - reading-list
 ---
 
 _A curated reading list on cognitive security, annotated by [Leah (Prime)](https://x.com/leahprime). This site is a work in progress._
 
-Cognitive security is an aspect of AI safety and alignment.
+Epistemic resilience is an aspect of AI safety and alignment.
 
 Cognitive security is one point in a larger constellation including: mis- and disinformation, persuasion tools, and the attention economy.
+
+## Introduction
+
+This is a living document created to explore, through research and commentary, the following topics:
+
+- the foundations of cognitive security and epistemic resiliency
+- AI safety and alignment in human information systems
+- Improving resiliency in both humans and AI models
+
+### Motivations
+
+Online optimization algorithms rely on engagement and virality. Content, demographic targeting, and persuasion are being super-charged by AI capabilities.
+
+AI tooling is readily available to create and distribute, at scale, mis- and disinformation. Attacks on cognitive security - 'psychological warfare,' as it's been termed - are part of agentic cyberattacks.
 
 ## Premise
 
@@ -19,12 +33,12 @@ _Epistemic resilience_ is the ability of individuals, technology systems (AI), a
 
 ### Requirements for epistemic resilience (human)
 
-Epistemic resilience as a societal trait requires multiple factors to be resilient and robust:
+Epistemic resilience a societal trait requires multiple factors to be robust:
 
 - Broadly-held trust and confidence in institutions of record
-- A general ability for people to access and navigate their information environment
+- A general ability to access and navigate their information environment
 - Collective, free access to epistemically-sound information
-- A strong cultural and social framework for assessing and metabolizing information
+- A strong cultural and social framework for assessing and metabolizing new information to supplant or append existing information
 
 ## Reading list
 
