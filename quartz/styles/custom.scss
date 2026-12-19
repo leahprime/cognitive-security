@@ -16,6 +16,7 @@
   & > article {
     font-size: 1.05rem;
     line-height: 1.75;
+    font-weight: 300;
 
     & > h1 {
       font-size: 2.4rem;
@@ -38,6 +39,12 @@
 
     & p {
       margin: 1.1em 0;
+    }
+
+    & strong,
+    & b,
+    & th {
+      font-weight: 600;
     }
   }
 }
