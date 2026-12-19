@@ -26,6 +26,10 @@ Each entry is one list item: the citation, a blank line, then the summary indent
 Add a ^short-id at the end of an entry if you want to link to it from elsewhere on the page.
 -->
 
+- Kokotajlo, D. (2020, November 20). [_Persuasion tools: AI takeover without AGI or agency?_](https://www.lesswrong.com/posts/qKvn7rxP2mzJbKfcA/persuasion-tools-ai-takeover-without-agi-or-agency) [Online forum post]. LessWrong.
+
+  Daniel Kokotajlo \[[AI 2027](https://ai-2027.com)\] writes about types of persuasion tools (e.g., targeting, recommendation feeds, chatbots) and their strengthening by AI. Acknowledges that while the Internet has “many inventions that improve collective epistemology [e.g., Wikipedia] [...] collective epistemology has deteriorated[.]” Speculates ideological strife as an outcome of effective persuasion tools; epistemological degradation could influence priorities of AI safety policy.
+
 - Steinhardt, J. [jsteinhardt]. (2026, May 25). [_Cognitive security as an AI safety cause area_](https://www.lesswrong.com/posts/KGcE7eAdfxHchk25X/cognitive-security-as-an-ai-safety-cause-area) [Online forum post]. LessWrong.
 
   jsteinhardt identifies cognitive security as an area of AI safety, and defines cognitive security as “the ability of humans to maintain control over their beliefs and actions.” Three vectors for harm are described: persuasion, AI psychosis (destabilized self through social and emotional over-reliance on AI), and convincing impersonation. Incentives to undermine cognitive security include to drive platform engagement, sell products, and for government purposes. Evaluations and studies are proposed as paths to navigating cognitive security and AI.
