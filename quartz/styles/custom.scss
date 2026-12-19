@@ -1,3 +1,207 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+// Cognitive Security: a single long document with a left-hand section navigation.
+
+// ---- Reading column ----------------------------------------------------------
+// Keep lines at a comfortable measure (~70 characters) regardless of screen width.
+.page > #quartz-body .center {
+  & > article,
+  & .page-header,
+  & .page-footer {
+    max-width: 44rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  & > article {
+    font-size: 1.05rem;
+    line-height: 1.75;
+
+    & > h1 {
+      font-size: 2.4rem;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    & h2,
+    & h3 {
+      letter-spacing: -0.01em;
+      // leave room so headings aren't glued to the top when jumped to from the nav
+      scroll-margin-top: 1.5rem;
+    }
+
+    & h2 {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--lightgray);
+    }
+
+    & p {
+      margin: 1.1em 0;
+    }
+  }
+}
+
+// ---- Links -------------------------------------------------------------------
+// Internal links (same document, other notes) keep Quartz's tinted pill.
+// External links (podcasts, videos, papers, sites) read as plain underlined text with an arrow.
+article a.external {
+  background-color: transparent;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--secondary) 45%, transparent);
+  text-underline-offset: 0.2em;
+  padding: 0;
+
+  &:hover {
+    text-decoration-color: var(--secondary);
+  }
+}
+
+// ---- Left-hand section navigation ---------------------------------------------
+.sidebar.left .toc {
+  min-height: 0;
+  flex: 1 1 auto;
+  overflow-y: auto;
+
+  & button.toc-header h3 {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gray);
+  }
+
+  & ul.toc-content.overflow {
+    border-left: 1px solid var(--lightgray);
+    margin-top: 0.75rem;
+
+    & > li {
+      margin: 0;
+
+      & > a {
+        display: block;
+        padding: 0.3rem 0 0.3rem 0.9rem;
+        margin-left: -1px;
+        border-left: 2px solid transparent;
+        font-size: 0.9rem;
+        line-height: 1.35;
+        color: var(--darkgray);
+        opacity: 1;
+        background: none;
+
+        &:hover {
+          color: var(--secondary);
+        }
+
+        // the section(s) currently on screen
+        &.in-view {
+          color: var(--secondary);
+          font-weight: 600;
+          opacity: 1;
+          border-left-color: var(--secondary);
+        }
+      }
+    }
+
+    // sub-sections are indented from the section rule, not from the page edge
+    & .depth-0 > a {
+      padding-left: 0.9rem;
+    }
+    & .depth-1 > a {
+      padding-left: 1.7rem;
+      font-size: 0.85rem;
+    }
+    & .depth-2 > a {
+      padding-left: 2.5rem;
+      font-size: 0.85rem;
+    }
+    & .depth-0,
+    & .depth-1,
+    & .depth-2 {
+      padding-left: 0;
+    }
+  }
+}
+
+// On phones the left sidebar is a header row; give the section list its own full-width row.
+@media all and ($mobile) {
+  .page > #quartz-body .sidebar.left {
+    flex-wrap: wrap;
+
+    & .toc {
+      flex: 1 1 100%;
+      order: 10;
+      padding-top: 1rem;
+      overflow-y: visible;
+
+      // keep the list from pushing the text off the first screen; it scrolls inside itself
+      & ul.toc-content.overflow {
+        max-height: 11rem;
+        overflow-y: auto;
+      }
+    }
+  }
+}
+
+// ---- Section numbering (1, 1.1, 1.1.1) -----------------------------------------
+// Numbers come from heading order via CSS counters, so they stay correct when sections are
+// reordered or inserted. The left navigation uses a matching set of counters.
+.page > #quartz-body .center > article {
+  counter-reset: sec1 sec2 sec3;
+
+  & h2 {
+    counter-increment: sec1;
+    counter-set: sec2 0 sec3 0;
+    &::before {
+      content: counter(sec1) ". ";
+      color: var(--gray);
+      font-weight: 500;
+    }
+  }
+  & h3 {
+    counter-increment: sec2;
+    counter-set: sec3 0;
+    &::before {
+      content: counter(sec1) "." counter(sec2) " ";
+      color: var(--gray);
+      font-weight: 500;
+    }
+  }
+  & h4 {
+    counter-increment: sec3;
+    &::before {
+      content: counter(sec1) "." counter(sec2) "." counter(sec3) " ";
+      color: var(--gray);
+      font-weight: 500;
+    }
+  }
+}
+
+.sidebar.left ul.toc-content {
+  counter-reset: nav1 nav2 nav3;
+
+  & .depth-0 {
+    counter-increment: nav1;
+    counter-set: nav2 0 nav3 0;
+    & > a::before {
+      content: counter(nav1) ". ";
+    }
+  }
+  & .depth-1 {
+    counter-increment: nav2;
+    counter-set: nav3 0;
+    & > a::before {
+      content: counter(nav1) "." counter(nav2) " ";
+    }
+  }
+  & .depth-2 {
+    counter-increment: nav3;
+    & > a::before {
+      content: counter(nav1) "." counter(nav2) "." counter(nav3) " ";
+    }
+  }
+  & li > a::before {
+    color: var(--gray);
+    font-variant-numeric: tabular-nums;
+  }
+}

@@ -1,11 +1,9 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: Cognitive Security
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
-  analytics:
-    provider: plausible
   locale: en-US
   baseUrl: leahprime.github.io/cognitive-security
   ignorePatterns:
@@ -16,29 +14,29 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
+      header: Inter
+      body: Inter
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#727272"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#587971"
-        highlight: rgba(143, 159, 169, 0.15)
+        light: "#fcfcfd"
+        lightgray: "#e6e7ec"
+        gray: "#70727f"
+        darkgray: "#464854"
+        dark: "#1c1d26"
+        secondary: "#3b46c4"
+        tertiary: "#6b74e0"
+        highlight: rgba(59, 70, 196, 0.08)
         textHighlight: "#fff23688"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#7f7f7f"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
+        light: "#14151b"
+        lightgray: "#2d2f3b"
+        gray: "#80838f"
+        darkgray: "#d2d4dc"
+        dark: "#ececf1"
+        secondary: "#97a1ff"
+        tertiary: "#b5bbff"
+        highlight: rgba(151, 161, 255, 0.12)
         textHighlight: "#b3aa0288"
   links:
     markdownLinkResolution: shortest
@@ -71,10 +69,12 @@ plugins:
     order: 30
   - source: "@quartz-community/table-of-contents"
     enabled: true
+    options:
+      maxDepth: 3
     order: 50
     layout:
-      position: right
-      priority: 30
+      position: left
+      priority: 50
   - source: "@quartz-community/description"
     enabled: true
     order: 70
@@ -140,12 +140,12 @@ plugins:
   - source: "@quartz-community/tag-page"
     enabled: true
   - source: "@quartz-community/explorer"
-    enabled: true
+    enabled: false
     layout:
       position: left
       priority: 50
   - source: "@quartz-community/graph"
-    enabled: true
+    enabled: false
     layout:
       position: right
       priority: 10
@@ -212,8 +212,7 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+        GitHub: https://github.com/leahprime/cognitive-security
     layout:
       position: footer
       priority: 50
@@ -240,7 +239,7 @@ plugins:
         - tags
         - aliases
       excludedProperties: []
-      hidePropertiesView: false
+      hidePropertiesView: true
     order: 5
     layout:
       position: beforeBody
