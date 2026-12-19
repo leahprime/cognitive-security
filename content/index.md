@@ -10,7 +10,7 @@ _A curated reading list on cognitive security, annotated by [Leah (Prime)](https
 
 Cognitive security is an aspect of AI safety and alignment.
 
-Cognitive security is one point in a larger constellation including: epistemics, humane design, mis- and disinformation, the attention economy, and information literacy.
+Cognitive security is one point in a larger constellation including: mis- and disinformation, persuasion tools, and the attention economy.
 
 ## Reading list
 
