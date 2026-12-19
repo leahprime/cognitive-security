@@ -3,7 +3,6 @@ title: Cognitive Security Reading List
 description: An annotated reading list on cognitive security created by @leahprime
 cssclasses:
   - reading-list
-  - no-numbering
 ---
 
 _A curated reading list on cognitive security, annotated by [Leah (Prime)](https://x.com/leahprime). This site is a work in progress._
@@ -11,6 +10,10 @@ _A curated reading list on cognitive security, annotated by [Leah (Prime)](https
 Cognitive security is an aspect of AI safety and alignment.
 
 Cognitive security is one point in a larger constellation including: mis- and disinformation, persuasion tools, and the attention economy.
+
+## Premise
+
+### Requirements for epistemic resilience (human)
 
 ## Reading list
 
