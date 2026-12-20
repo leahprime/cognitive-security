@@ -362,3 +362,9 @@ article section.footnotes {
     content: none;
   }
 }
+
+// The sidebar already carries the site title, so the reading-list page skips the repeated page
+// title above the byline. (The frontmatter `title` still sets the browser tab title.)
+#quartz-body:has(article.reading-list) .center > .page-header .article-title {
+  display: none;
+}

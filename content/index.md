@@ -5,68 +5,65 @@ cssclasses:
   - reading-list
 ---
 
-_A site on epistemic resilience and cognitive security, maintained and written by [Leah (Prime)](https://x.com/leahprime). This site is a work in progress._
+_A site on human epistemic alignment, maintained and written by [Leah (Prime)](https://x.com/leahprime). This site is a work in progress._
 
-Epistemic resilience is an aspect of AI safety and alignment.
+Epistemic alignment is an aspect of AI safety.
 
-Cognitive security is one point in a larger constellation including: mis- and disinformation, persuasion tools, and the attention economy.
+Human epistemic alignment includes the formation of beliefs, trust, and collective sense-making to be aligned with truth as AI shapes our information environment.
+
+- Individual defenses (_cognitive security_)
+- Recovery from manipulation or confusion (_epistemic resilience_)
+- The systemic disruption itself (_the epistemic storm_)
 
 ## Introduction
 
-This is a living document to explore how to prepare for and navigate epistemic resiliency, and its relationship to AI safety and alignment. It explores:
+This is a living document intended to (1) research and analyze existing work in the area of human epistemic alignment, (2) discuss tactics for developing epistemic resilience, (3) link to recommended readings and resources. It is intended to be an accessible resource for those interested in how our information environments are affected by AI.
 
-- the foundations of cognitive security and epistemic resiliency
-- tactics and actions for individuals, institutions, and AI companies to improve epistemic resilience
-- AI safety and alignment in human information systems
-- research and analysis on improving epistemic resiliency in both humans and AI models
+This document explores:
+
+- The foundations of cognitive security and epistemic resilience
+- Tactics and actions for individuals, institutions, and AI companies to improve epistemic resilience
+- AI safety and alignment in human information environments
+- Research and analysis on improving epistemic resilience
 
 ### Motivations
 
 There are multiple motivations for this document:
 
+- The degradation of public epistemics over the last ten years
 - The individual challenge of reading and discerning AI news
-- Aggregation platforms, social media, and recommendation engines using AI systems for persuasion (commercial, ideological)
+- Aggregation platforms, social media, and recommendation engines’ use of AI systems for persuasion (commercial, ideological)
 - Institutional participation in the governance of AI as it applies to information ecosystems
-- Frontier labs' research and findings AI model's capabilities for persuasion and sycophancy
+- Frontier labs’ research and findings on AI models’ capabilities for persuasion and sycophancy
 - The use of AI tools to manipulate information environments
 
 #### AI acceleration
 
-As AI development accelerates, the ecosystem of information around AI - through news articles, video content, social media - also accelerates. Every day, new stories break about mathematical and scientific findings, emergent research, cyberattacks, and regulation.
+As AI development accelerates, the ecosystem of information around AI—through news articles, video content, social media—also accelerates. Every day, new stories break about mathematical and scientific findings, emergent research, cyberattacks, and regulation. There is an overwhelming amount of information to navigate, and it can be difficult to contextualize.
 
-- There is an overwhelming amoung of informatino to navigate
+#### Persuasion and recommendation algorithms
 
-#### Social media and recommendation algorithms
+Online optimization algorithms rely on engagement and virality. Content, demographic targeting, and persuasion are supercharged by AI capabilities.
 
-Online optimization algorithms rely on engagement and virality. Content, demographic targeting, and persuasion are being super-charged by AI capabilities.
-
-AI tooling is readily available to create and distribute, at scale, mis- and disinformation. Attacks on cognitive security - 'psychological warfare,' as it's been termed - are part of agentic cyberattacks.
-
-There has been observable, massive degradation in public trust over the last ten years. Repairing and strengthening our shared sense of reality is, I believe, a pre-requisite for us, collectively, to navigate AI turbulence.
-
-I want to publicly document reading and research in the subject, adding my own thoughts and analysis.
-
-### Objectives
-
-- Create an accessible document for those interested in how our information environments are affected by AI
-- Provide recommended readings and resources
-- Analyze existing research, theories, and ideas about how safety and alignment are addressing the issue of epistemic degradation
+AI tooling is readily available to create and distribute, at scale, mis- and disinformation. Attacks on cognitive security—so-called ‘psychological warfare’—are a component of AI-enabled cyberattacks.
 
 ### Terminology
 
 _Cognitive security_ is “the ability of humans to maintain control over their beliefs and actions.”[^kokotajlo]
 
+_Human epistemic alignment_ includes the formation of beliefs, trust, and collective sense-making to be aligned with truth as AI shapes our information environment.
+
 _Epistemic resilience_ is the ability of individuals, technology systems (AI), and institutions to create and maintain grounded information ecosystems, despite shock, manipulation, and/or uncertainty.
 
 _Epistemic storm_ is “a condition in which knowing what is true, whom to trust, what to feel, and what to say all break down.”[^Topia]
 
-#### Requirements for epistemic resilience (societal)
+## Requirements for epistemic resilience (societal)
 
 Epistemic resilience as a societal trait requires multiple factors to be robust:
 
-- Broadly-held trust and confidence in institutions of record
+- Broadly held trust and confidence in institutions of record
 - A general ability to access and navigate the information environment
-- Collective, free access to epistemically-sound information
+- Collective, free access to epistemically sound information
 - A strong cultural and social framework for assessing and metabolizing new information to supplant or append existing information
 
 ## AI Persuasion
