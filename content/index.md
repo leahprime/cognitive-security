@@ -42,6 +42,8 @@ _Cognitive security_ is “the ability of humans to maintain control over their 
 
 _Epistemic resilience_ is the ability of individuals, technology systems (AI), and institutions to create and maintain grounded information ecosystems, despite shock, manipulation, and/or uncertainty.
 
+_Epistemic storm_ is "a condition in which knowing what is true, whom to trust, what to feel, and what to say all break down."[^Topia]
+
 #### Requirements for epistemic resilience (human)
 
 Epistemic resilience as a societal trait requires multiple factors to be robust:
