@@ -17,8 +17,7 @@ This is a living document to explore the interface of human cognition and episte
 
 - the foundations of cognitive security and epistemic resiliency
 - AI safety and alignment in human information systems
-- research and analysis on
-- improving epistemic resiliency in both humans and AI models
+- research and analysis on improving epistemic resiliency in both humans and AI models
 
 ### Motivations
 
@@ -26,7 +25,7 @@ Online optimization algorithms rely on engagement and virality. Content, demogra
 
 AI tooling is readily available to create and distribute, at scale, mis- and disinformation. Attacks on cognitive security - 'psychological warfare,' as it's been termed - are part of agentic cyberattacks.
 
-There has been observable, massive degredation in public trust over the last ten years. Repairing and strengthening our shared sense of reality is, I believe, a pre-requisite for us, collectively, to navigate AI turbulence.
+There has been observable, massive degradation in public trust over the last ten years. Repairing and strengthening our shared sense of reality is, I believe, a pre-requisite for us, collectively, to navigate AI turbulence.
 
 I want to publicly document reading and research in the subject, and add my own thoughts and analysis.
 
@@ -34,7 +33,7 @@ I want to publicly document reading and research in the subject, and add my own 
 
 - Create an accessible document for those interested in how our information environments are affected by AI
 - Provide recommended readings and resources
-- Analyze existing research, theories, and ideas about how safety and alignment is addressing the issue of epistemic degredation
+- Analyze existing research, theories, and ideas about how safety and alignment is addressing the issue of epistemic degradation
 
 ### Premise
 
@@ -50,6 +49,10 @@ Epistemic resilience as a societal trait requires multiple factors to be robust:
 - A general ability to access and navigate the information environment
 - Collective, free access to epistemically-sound information
 - A strong cultural and social framework for assessing and metabolizing new information to supplant or append existing information
+
+## AI Persuasion
+
+### AI sycophancy
 
 ## Reading list
 
