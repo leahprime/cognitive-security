@@ -13,9 +13,10 @@ Cognitive security is one point in a larger constellation including: mis- and di
 
 ## Introduction
 
-This is a living document to explore the interface of human cognition and epistemics as it relates to AI safety and alignment. It explores:
+This is a living document to explore how to prepare for and navigate epistemic resiliency, and its relationship to AI safety and alignment. It explores:
 
 - the foundations of cognitive security and epistemic resiliency
+- tactics and actions for individuals, institutions, and AI companies to improve epistemic resilience
 - AI safety and alignment in human information systems
 - research and analysis on improving epistemic resiliency in both humans and AI models
 
@@ -27,7 +28,7 @@ AI tooling is readily available to create and distribute, at scale, mis- and dis
 
 There has been observable, massive degradation in public trust over the last ten years. Repairing and strengthening our shared sense of reality is, I believe, a pre-requisite for us, collectively, to navigate AI turbulence.
 
-I want to publicly document reading and research in the subject, and add my own thoughts and analysis.
+I want to publicly document reading and research in the subject, adding my own thoughts and analysis.
 
 ### Objectives
 
@@ -79,6 +80,10 @@ Add a ^short-id at the end of an entry if you want to link to it from elsewhere 
 - Steinhardt, J. [jsteinhardt]. (2026, May 25). [_Cognitive security as an AI safety cause area_](https://www.lesswrong.com/posts/KGcE7eAdfxHchk25X/cognitive-security-as-an-ai-safety-cause-area) [Online forum post]. LessWrong.
 
   jsteinhardt identifies cognitive security as an area of AI safety, and defines cognitive security as “the ability of humans to maintain control over their beliefs and actions.” Three vectors for harm are described: persuasion, AI psychosis (destabilized self through social and emotional over-reliance on AI), and convincing impersonation. Incentives to undermine cognitive security include to drive platform engagement, sell products, and for government purposes. Evaluations and studies are proposed as paths to navigating cognitive security and AI.
+
+- Topia, A. (2026, December 19). [_How to survive the AI epistemic storm: Part I_](https://atoosatopia.substack.com/p/how-to-survive-the-ai-epistemic-storm) [Blog post]. Substack.
+
+  Topia writes that the acceleration of AI is unlike anything humans have encountered before. AI acceleration and reporting has created an information environment where assessing truth, trust, and response all break down - termed an ‘epistemic storm.’ She suggests four individual actions to navigate the epistemic storm: assist reading with a high-quality dictionary, interpret information against larger socioeconomic and historical context, follow a diverse selection of content, and build collectives around the subject.
 
 <!--
 SECTION SCAFFOLDING (parked until there are enough entries to organize):
