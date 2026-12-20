@@ -42,7 +42,7 @@ _Cognitive security_ is “the ability of humans to maintain control over their 
 
 _Epistemic resilience_ is the ability of individuals, technology systems (AI), and institutions to create and maintain grounded information ecosystems, despite shock, manipulation, and/or uncertainty.
 
-_Epistemic storm_ is "a condition in which knowing what is true, whom to trust, what to feel, and what to say all break down."[^Topia]
+_Epistemic storm_ is “a condition in which knowing what is true, whom to trust, what to feel, and what to say all break down.”[^Topia]
 
 #### Requirements for epistemic resilience (human)
 
@@ -130,3 +130,5 @@ SECTION SCAFFOLDING (parked until there are enough entries to organize):
 -->
 
 [^kokotajlo]: Kokotajlo, D. (2020, November 20). [_Persuasion tools: AI takeover without AGI or agency?_](https://www.lesswrong.com/posts/qKvn7rxP2mzJbKfcA/persuasion-tools-ai-takeover-without-agi-or-agency) [Online forum post]. LessWrong.
+
+[^Topia]: Topia, A. (2026, December 19). [_How to survive the AI epistemic storm: Part I_](https://atoosatopia.substack.com/p/how-to-survive-the-ai-epistemic-storm) [Blog post]. Substack.
