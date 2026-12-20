@@ -219,8 +219,8 @@ article a.external {
 .page > #quartz-body .center > article.reading-list {
   // only lists whose items hold a citation and an annotation (two paragraphs); ordinary bullet
   // lists on the page keep their normal look
-  & > .markdown-preview-view > ul:has(> li > p + p),
-  & > .markdown-preview-view > .el-ul > ul:has(> li > p + p) {
+  & > .markdown-preview-view > ul:has(> li > p + .callout),
+  & > .markdown-preview-view > .el-ul > ul:has(> li > p + .callout) {
     list-style: none;
     padding: 0;
     margin: 2rem 0;
@@ -252,15 +252,45 @@ article a.external {
         color: var(--dark);
       }
 
-      // annotation: indented under the citation, regular (not italic) text
-      & > p + p {
+      // annotation: a collapsed "Summary" callout under the citation; click to expand. Stripped
+      // of the callout box so it reads as a quiet disclosure, not a panel.
+      & > .callout {
         margin: 0 0 0 2rem;
-        font-style: normal;
-        // one size below the essay text, and a touch quieter, so annotations support the argument
-        // instead of competing with it
-        font-size: 0.95rem;
-        line-height: 1.65;
-        color: color-mix(in srgb, var(--darkgray) 75%, var(--gray));
+        padding: 0;
+        border: none;
+        background: none;
+        box-shadow: none;
+        --color: var(--gray);
+
+        & > .callout-title {
+          padding: 0;
+          gap: 0.35rem;
+          font-size: 0.85rem;
+          font-weight: 400;
+          color: var(--gray);
+          cursor: pointer;
+
+          & > .callout-icon {
+            display: none;
+          }
+          &:hover {
+            color: var(--secondary);
+          }
+        }
+
+        & > .callout-content {
+          padding: 0.5rem 0 0;
+          font-style: normal;
+          // one size below the essay text, and a touch quieter, so annotations support the
+          // argument instead of competing with it
+          font-size: 0.95rem;
+          line-height: 1.65;
+          color: color-mix(in srgb, var(--darkgray) 75%, var(--gray));
+
+          & > p {
+            margin: 0;
+          }
+        }
       }
     }
   }
