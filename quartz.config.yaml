@@ -4,6 +4,9 @@ configuration:
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
+  analytics:
+    provider: goatcounter
+    websiteId: leahprime
   locale: en-US
   baseUrl: epistemicalignment.com
   ignorePatterns:
