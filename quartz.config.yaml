@@ -6,7 +6,7 @@ configuration:
   enablePopovers: true
   analytics:
     provider: goatcounter
-    websiteId: leahprime
+    websiteId: epistemicalignment
   locale: en-US
   baseUrl: epistemicalignment.com
   ignorePatterns:
