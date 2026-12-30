@@ -49,7 +49,7 @@ AI tooling is readily available to create and distribute, at scale, mis- and dis
 
 ### Terminology
 
-_Cognitive security_ is “the ability of humans to maintain control over their beliefs and actions.”[^kokotajlo]
+_Cognitive security_ is “the ability of humans to maintain control over their beliefs and actions.”[^steinhardt]
 
 _Human epistemic alignment_ includes the formation of beliefs, trust, and collective sense-making to be aligned with truth as AI shapes our information environment.
 
@@ -147,6 +147,6 @@ SECTION SCAFFOLDING (parked until there are enough entries to organize):
 - [TODO: Title](https://example.com) — Author (Year). _Type._ Why it matters.
 -->
 
-[^kokotajlo]: Kokotajlo, D. (2020, November 20). [_Persuasion tools: AI takeover without AGI or agency?_](https://www.lesswrong.com/posts/qKvn7rxP2mzJbKfcA/persuasion-tools-ai-takeover-without-agi-or-agency) [Online forum post]. LessWrong.
+[^steinhardt]: Steinhardt, J. [jsteinhardt]. (2026, May 25). [_Cognitive security as an AI safety cause area_](https://www.lesswrong.com/posts/KGcE7eAdfxHchk25X/cognitive-security-as-an-ai-safety-cause-area) [Online forum post]. LessWrong.
 
 [^Topia]: Topia, A. (2026, December 19). [_How to survive the AI epistemic storm: Part I_](https://atoosatopia.substack.com/p/how-to-survive-the-ai-epistemic-storm) [Blog post]. Substack.
